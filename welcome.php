@@ -1,0 +1,18 @@
+<?php
+
+if (isset($_GET['user'])) {
+    $user = $_GET['user'];
+} else {
+   
+    header("Location: login.php");
+    exit;
+}
+?>
+<html>
+<head><title>Welcome Page</title></head>
+<body>
+<h2 align="center">WELCOME PAGE</h2>
+<h3 align="center" style="color:green;">Welcome, <?php echo htmlspecialchars($user); ?>!</h3>
+<a href="logout.php">Logout</a>
+</body>
+</html>                                                                                          
